@@ -1,1 +1,1 @@
-######<span align="center"> Copyright © 2015 Thunderbots Robotics </span>
+######<div align="center"> Copyright © 2015 Thunderbots Robotics </div>
