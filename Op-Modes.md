@@ -22,8 +22,9 @@ protected String[] getDriveMotorNames() {
     String[] drivemotors = {"left_motor", "right_motor"};
     returm drivemotors;
 }
+`
 
-The `getDriveMotorNames() method is the only method you really need to get your op mode up and running, but there is more customization available if you need it.
+The `getDriveMotorNames()` method is the only method you really need to get your op mode up and running, but there is more customization available if you need it.
 
 ## Robot initialization
 
