@@ -2,6 +2,10 @@
 
 Op Modes in the Thunderbots SDK are easy to create and maintain. Most op modes should be a subclass of `SimpleOpMode`, `TeleOp`, or `Autonomous`. The main procedure of any op mode should be implemented in the `main()` method, or the `mainLoop()` method if the OpMode is designed to be looping.
 
+# Op Mode Types
+
+Op Modes are usually one of three types: Tele-Operated, Autonomous, or Test. TeleOp programs should extend `TeleOp`, as the TeleOp class provides default functionality. Autonomous programs can extend TeleOp as well, but extending `Autonomous` provides the same functionality and makes the purpose of the class more clear. Test programs should extend `LightningOpMode`, as there is no need for a DriveSystem in an test program.
+
 # Drive motor setup
 
 Every `SimpleOpMode` must have a `getDriveMotorNames()` method that takes no arguments and returns an array of strings with the names of motors. For example, consider a robot with four wheels, where the front left motor is named "front_left", the front right motor is named " front_right", the back left motor is named "back_left", and the back right motor is named " back_right". For this robot, the `getDriveMotorNames()` method would look like this:
